@@ -1,0 +1,1 @@
+Source article can be found [here](https://medium.com/salt-pepper/creating-objects-without-specifying-their-concrete-classes-3d3c88f67429)
